@@ -28,7 +28,7 @@ nmap -p- -sS --min-rate 5000 --open -vvv -n -Pn 172.17.0.2
 * **22/tcp** - SSH
 
 ```
-nmap -sCV -p22,80 172.17.0.2
+nmap -sCV -p22,80 172.18.0.2
 ```
 
 **Servicios detectados:**
