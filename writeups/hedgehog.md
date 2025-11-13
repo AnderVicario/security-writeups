@@ -1,6 +1,6 @@
 # HedgeHog
 
-Dificultad: Fácil
+Dificultad: Muy fácil
 
 ## Reconocimiento
 
