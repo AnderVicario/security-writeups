@@ -72,7 +72,9 @@ Carnets              (Status: 200) [Size: 7053]
 
 ### Explotación
 
-El puerto `9229` corresponde al inspector de Node.js, que está expuesto sin autenticación. Esto permite ejecutar código arbitrario en el contexto del proceso Node.js.
+En el puerto `8080` podemos ver la web de la autoescuela, pero no parece que haya mucho más a parte de la página principal y la sección de contacto. El formulario parece que no refleja nada en la web por lo que XSS queda descartado a priori.
+
+Investigando, el puerto `9229` corresponde al inspector de Node.js, que parece está expuesto sin autenticación. Esto permite ejecutar código arbitrario en el contexto del proceso Node.js.
 
 Nos conectamos al inspector:
 
