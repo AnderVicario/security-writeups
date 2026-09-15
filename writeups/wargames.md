@@ -243,50 +243,6 @@ Ya tenemos acceso como el usuario `joshua`.
 
 ### Escalada de privilegios
 
-_(Pendiente)_
-
-Posibles vectores a revisar:
-
-* Probar las mismas credenciales en FTP:
-
-```bash
-ftp 172.17.0.2
-# Usuario: joshua
-# Contraseña: 1983@1983
-```
-
-El `README.txt` menciona una carpeta compartida en red, por lo que el FTP puede contener archivos interesantes.
-
-* Enumerar permisos sudo:
-
-```bash
-sudo -l
-```
-
-* Buscar binarios SUID/SGID:
-
-```bash
-find / -perm -4000 -type f 2>/dev/null
-find / -perm -2000 -type f 2>/dev/null
-```
-
-* Revisar tareas cron:
-
-```bash
-cat /etc/crontab
-ls -la /etc/cron.*
-```
-
-* Buscar archivos escribibles o scripts ejecutados por root:
-
-```bash
-find / -writable -type f 2>/dev/null
-```
-
-***
-
-### Escalada de privilegios
-
 Enumeramos binarios SUID:
 
 ```bash

@@ -10,4 +10,5 @@
 * [Validation](writeups/validation.md)
 * [Tproot](writeups/tproot.md)
 * [Autoescuela](writeups/autoescuela.md)
+* [Hannah's Coffee](writeups/hannahs-coffee.md)
 * [WarGames](writeups/wargames.md)
