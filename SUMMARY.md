@@ -10,3 +10,4 @@
 * [Validation](writeups/validation.md)
 * [Tproot](writeups/tproot.md)
 * [Autoescuela](writeups/autoescuela.md)
+* [WarGames](writeups/wargames.md)
