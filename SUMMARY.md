@@ -2,13 +2,18 @@
 
 ## Writeups
 
-* [Injection](README.md)
-* [Trust](writeups/trust.md)
-* [BreakMySSH](writeups/breakmyssh.md)
-* [FirstHacking](writeups/firsthacking.md)
-* [HedgeHog](writeups/hedgehog.md)
-* [Validation](writeups/validation.md)
-* [Tproot](writeups/tproot.md)
-* [Autoescuela](writeups/autoescuela.md)
-* [Hannah's Coffee](writeups/hannahs-coffee.md)
-* [WarGames](writeups/wargames.md)
+## Fácil
+
+* [Hannah's Coffee](README.md)
+* [WarGames](facil/wargames.md)
+* [Autoescuela](facil/autoescuela.md)
+* [Validation](facil/validation.md)
+
+## Muy Fácil
+
+* [Injection](muy-facil/injection.md)
+* [Trust](muy-facil/trust.md)
+* [Tproot](muy-facil/tproot.md)
+* [HedgeHog](muy-facil/hedgehog.md)
+* [FirstHacking](muy-facil/firsthacking.md)
+* [BreakMySSH](muy-facil/breakmyssh.md)
