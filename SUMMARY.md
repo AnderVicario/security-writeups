@@ -8,6 +8,7 @@
 * [WarGames](facil/wargames.md)
 * [Autoescuela](facil/autoescuela.md)
 * [Validation](facil/validation.md)
+* [Internal](facil/internal.md)
 
 ## Muy Fácil
 
