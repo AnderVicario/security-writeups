@@ -5,6 +5,7 @@
 ## Fácil
 
 * [Hannah's Coffee](README.md)
+* [Bypassme](facil/bypassme.md)
 * [WarGames](facil/wargames.md)
 * [Autoescuela](facil/autoescuela.md)
 * [Validation](facil/validation.md)
