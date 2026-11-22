@@ -5,6 +5,7 @@
 ## MEDIO
 
 * [Noctis](README.md)
+* [Decompile](medio/decompile.md)
 * [Flasky](medio/flasky.md)
 
 ## Fácil
