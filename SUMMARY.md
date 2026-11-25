@@ -8,6 +8,7 @@
 * [Decompile](medio/decompile.md)
 * [Flasky](medio/flasky.md)
 * [TrailPack](medio/trailpack.md)
+* [NightBlade](medio/nightblade.md)
 
 ## Fácil
 
