@@ -15,6 +15,7 @@
 
 ## Fácil
 
+* [Cap](facil/cap.md)
 * [File](facil/file.md)
 * [Hannah's Coffee](<README (1).md>)
 * [Bypassme](facil/bypassme.md)
