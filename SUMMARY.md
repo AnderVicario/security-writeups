@@ -1,10 +1,9 @@
 # Table of contents
 
-## Writeups
-
 ## MEDIO
 
-* [DoubleTake](README.md)
+* [DarkTrust](README.md)
+* [DoubleTake](<README (5).md>)
 * [Stream](<README (4).md>)
 * [Zabbix](<README (3).md>)
 * [Noctis](<README (2).md>)
