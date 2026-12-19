@@ -2,7 +2,8 @@
 
 ## MEDIO
 
-* [DarkTrust](README.md)
+* [Bedside](README.md)
+* [DarkTrust](<README (6).md>)
 * [DoubleTake](<README (5).md>)
 * [Stream](<README (4).md>)
 * [Zabbix](<README (3).md>)
