@@ -1,13 +1,15 @@
 # Table of contents
 
+* [Inicio](README.md)
+
 ## MEDIO
 
-* [Bedside](README.md)
-* [DarkTrust](<README (6).md>)
-* [DoubleTake](<README (5).md>)
-* [Stream](<README (4).md>)
-* [Zabbix](<README (3).md>)
-* [Noctis](<README (2).md>)
+* [Bedside](medio/bedside.md)
+* [DarkTrust](medio/darktrust.md)
+* [DoubleTake](medio/doubletake.md)
+* [Stream](medio/stream.md)
+* [Zabbix](medio/zabbix.md)
+* [Noctis](medio/noctis.md)
 * [Decompile](medio/decompile.md)
 * [TocTou](medio/toctou.md)
 * [Flasky](medio/flasky.md)
@@ -19,7 +21,7 @@
 
 * [Cap](facil/cap.md)
 * [File](facil/file.md)
-* [Hannah's Coffee](<README (1).md>)
+* [Hannah's Coffee](facil/hannahs-coffee.md)
 * [Bypassme](facil/bypassme.md)
 * [WarGames](facil/wargames.md)
 * [Autoescuela](facil/autoescuela.md)
